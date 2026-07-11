@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.venv_sync_last
+
+# JITX local state and generated outputs
+.jitx/
+.socket.jitx
+designs/
+parts-db/
+3d-models/
+
+# Local agent/workspace instructions
+.agents/
+.codex/
+AGENTS.md
+
+# Editor and operating-system noise
+.DS_Store
+Thumbs.db
+
+# Keep the shared JITX/VS Code launch configuration.
+!.vscode/
+!.vscode/*.json
